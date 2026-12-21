@@ -1,0 +1,11 @@
+Task: Defining the Problem Statement and Identifying Basic Requirements
+
+During the week, the assigned task was to look closely at the problems in the healthcare camp information system. The goal was to create a problem statement for the new application. The main focus was on understanding what different users needed and deciding what issues the application should fix.
+
+The biggest problem found was that people do not always get accurate information about health camps near them. Details like camp location, date, time, services offered and registration steps are shared through different channels. This makes it hard for individuals to find health camps that fit their needs and location.
+
+The proposed problem statement was developed to highlight the need for a mobile application. This app should help people easily find health camps nearby and get details about medical checkup services. It should also allow organizers to manage camp details and keep track of participants.
+
+Basic requirements were gathered by looking at the types of users. Patients or general users need the ability to search for camps, see all the details. Sign up. Organizers need tools to update camp information and track attendance. Doctors need to access medical checkup data. Administrators need to manage the system.
+
+The application must offer an interface, clear information and easy access to health camp services.
