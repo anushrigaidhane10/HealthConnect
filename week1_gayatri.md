@@ -14,13 +14,14 @@ Compared all three ideas based on their social usefulness, technical feasibility
 Finding nearby health camps and obtaining their complete information can be difficult because details are available through different sources. People may miss important checkup opportunities due to a lack of timely information. Organizers also need an efficient way to handle registrations and attendance. HealthConnect proposes a centralized solution to make these processes easier.
 
 4. Project Goals
-   - Develop a centralized application for locating health camps.
-   - Provide accurate and organized camp information to users.
-   - Implement registration facilities for interested participants.
-   - Provide notifications regarding upcoming health camps.
-   - Improve the management of camp details, registrations, and attendance.
+  - Develop a centralized application for locating health camps.
+  - Provide accurate and organized camp information to users.
+  - Implement registration facilities for interested participants.
+  - Provide notifications regarding upcoming health camps.
+  - Improve the management of camp details, registrations, and attendance.
 
 5. Users, Functionalities and Limitations
+   
 Target Users: Patients, general public, doctors, health camp organizers, and administrators.
 
 Functionalities:
