@@ -1,11 +1,48 @@
-Task: Defining the Problem Statement and Identifying Basic Requirements
 
-During the week, the assigned task was to look closely at the problems in the healthcare camp information system. The goal was to create a problem statement for the new application. The main focus was on understanding what different users needed and deciding what issues the application should fix.
+1. Identification of Real-World Problem -
 
-The biggest problem found was that people do not always get accurate information about health camps near them. Details like camp location, date, time, services offered and registration steps are shared through different channels. This makes it hard for individuals to find health camps that fit their needs and location.
+Identified the problem of inefficient health camp information management and accessibility. People often struggle to find nearby camps, while organizers face difficulties in maintaining participant registrations and attendance records manually. This highlights the need for a digital healthcare information system.
 
-The proposed problem statement was developed to highlight the need for a mobile application. This app should help people easily find health camps nearby and get details about medical checkup services. It should also allow organizers to manage camp details and keep track of participants.
+2. Brainstorming and Project Selection -
 
-Basic requirements were gathered by looking at the types of users. Patients or general users need the ability to search for camps, see all the details. Sign up. Organizers need tools to update camp information and track attendance. Doctors need to access medical checkup data. Administrators need to manage the system.
+Considered three possible final-year project ideas:
+- LegacySeed: A digital tree plantation tracking application with plant care reminders and photo-based growth monitoring.
+- HealthConnect: A health camp locator application providing information, registration, and management facilities.
+- LifeSignal: A mental wellness companion that focuses on emotional well-being and building social connections.
+Analysed the objectives, possible features, technical requirements, and real-world benefits of all three ideas. Following evaluation and discussion with the project guide, HealthConnect was finalized as the project because it provides a practical solution to healthcare information and management problems.
 
-The application must offer an interface, clear information and easy access to health camp services.
+3. Problem Description -
+
+There is no convenient centralized platform for accessing information about nearby health camps and medical checkup services. Users face difficulties in finding camp schedules and completing registrations. Organizers also experience challenges in maintaining participant information manually. HealthConnect aims to provide a common digital platform for both users and organizers.
+
+4. Project Goals -
+1) Develop a user-friendly Android application for health camp discovery.
+2) Provide location-based information about available health camps.
+3) Enable convenient online registration for medical camps.
+4) Maintain organized information about registered participants.
+5) Provide separate facilities for administrators, organizers, doctors, and users.
+
+5.  Users, Functionalities and Limitations
+
+Target Users:
+- Patients who want to attend health camps.
+- Organizers responsible for conducting camps.
+- Doctors providing medical checkup services.
+- Administrators managing the application.
+
+Functionalities:
+
+- Different user roles and login facilities.
+- Health camp listing and location details.
+- Camp registration and participant records.
+- Camp information management.
+- Attendance tracking.
+- Notifications and reminders.
+
+Limitations:
+
+- Only listed health camps will be available through the application.
+- Organizers must regularly update camp information.
+- The application requires suitable internet and location services.
+- Medical services depend on the respective camp organizers.
+- It does not replace direct consultation with healthcare professionals.
