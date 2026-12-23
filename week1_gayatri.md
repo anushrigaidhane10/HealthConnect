@@ -32,7 +32,7 @@ Functionalities:
 - Camp reminders and notifications.
 - Administrative control and attendance management.
 
-*Limitations:*
+Limitations:
 - The application depends on organizers to provide correct information.
 - An internet connection is required for accessing updated records.
 - Location features require GPS access and user permission.
