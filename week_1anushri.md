@@ -1,10 +1,40 @@
-*Task: Research and Selection of Project Topic*
+### 1. Identification of Real-World Problem
+Identified the problem of limited awareness about free and affordable health camps. Many people are unable to access information about nearby medical checkup facilities because details are scattered across different sources. This creates difficulties in finding suitable health camps.
 
-During the first week, the assigned task was to research potential final-year project topics related to healthcare and mobile application development. The focus was on identifying a project that addresses a real-world problem and provides a useful technological solution. Different application ideas were explored by considering their practical implementation, usefulness, technical requirements, and benefits to society.
+### 2. Brainstorming and Project Selection
+Explored the following three project ideas:
+- **LegacySeed:** An application that allows users to plant trees, receive reminders for their care, and track their growth through photographs.
+- **HealthConnect:** An application that helps users locate nearby health camps and access medical checkup information.
+- **LifeSignal:** A mental health and social connection application that supports emotional well-being and social interaction.
 
-After exploring the healthcare domain, the concept of developing a Health Camp and Checkup Locator Application was identified as a suitable project idea. The research focused on understanding the importance of health camps, preventive healthcare, and the availability of medical checkup facilities in different locations. It was observed that health camps play an important role in providing basic medical services, health awareness, and affordable checkups to people.
+Compared the ideas based on their usefulness, feasibility, technical requirements, and social impact. Discussed them with the project guide and selected HealthConnect as the most practical and beneficial project.
 
-The proposed project, named *"HealthConnect – Health Camp & Checkup Locator Application"*, aims to connect people with healthcare services by providing information about available health camps through a mobile application. The project was selected because it addresses a practical problem and has the potential to benefit both the public and healthcare organizers.
+### 3. Problem Description
+People often miss free and affordable health camps due to a lack of awareness and scattered information. Details regarding camp locations, dates, timings, and available medical services are not easily accessible. Finding suitable health camps becomes difficult without a centralized information system. Therefore, a mobile application is required to simplify health camp discovery and registration.
 
-The project concept was further examined to understand its usefulness, feasibility, and possible implementation. The basic purpose of the application and its expected benefits were identified.
+### 4. Project Goals
+1. Provide information about nearby health camps.
+2. Display complete details of camps, including dates, timings, locations, and services.
+3. Allow users to register for available health camps.
+4. Send reminders about upcoming registered health camps.
+5. Simplify health camp management for organizers.
 
+### 5. Users, Functionalities and Limitations
+
+**Target Users:** 
+
+Patients, general public, health camp organizers, doctors, and administrators.
+
+**Functionalities:**
+- User registration and login.
+- Location-based health camp searching.
+- Viewing camp details and available services.
+- Online camp registration.
+- Notifications and reminders.
+- Camp and attendance management.
+
+**Limitations:**
+- Requires an internet connection for updated information and registration.
+- Depends on organizers for accurate camp details.
+- Location access requires user permission.
+- Does not provide medical diagnosis or treatment.
