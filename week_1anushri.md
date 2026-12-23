@@ -7,7 +7,7 @@ Explored the following three project ideas:
 - **HealthConnect:** An application that helps users locate nearby health camps and access medical checkup information.
 - **LifeSignal:** A mental health and social connection application that supports emotional well-being and social interaction.
 
-Compared the ideas based on their usefulness, feasibility, technical requirements, and social impact. Discussed them with the project guide and selected HealthConnect as the most practical and beneficial project.
+Compared the ideas based on their usefulness, feasibility, technical requirements, and social impact. Discussed them with the project guide and selected HealthConnect as the most practical and beneficial project. 
 
 ### 3. Problem Description
 People often miss free and affordable health camps due to a lack of awareness and scattered information. Details regarding camp locations, dates, timings, and available medical services are not easily accessible. Finding suitable health camps becomes difficult without a centralized information system. Therefore, a mobile application is required to simplify health camp discovery and registration.
