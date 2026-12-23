@@ -1,11 +1,40 @@
-Task: Defining Project Scope and Studying Technical Feasibility
+1. Identification of Real-World Problem
+Investigated the challenges associated with finding and managing health camps. Identified that people often depend on different sources to obtain health camp information, which can result in incomplete or outdated details. Also recognized the need for an organized system to manage camp registrations and participant attendance.
 
-During the first week, the assigned task was to identify the scope of the HealthConnect application and study the technical requirements necessary for its future development. The purpose was to understand the application boundaries, intended users, major modules, and technologies that could be used to implement the proposed system.
+2. Brainstorming and Project Selection
+Studied three different project ideas related to environmental awareness, healthcare, and mental wellness:
 
-The scope of the project includes developing an Android-based application that provides information about health camps and medical checkup facilities. The application will support different categories of users, including patients, organizers, doctors, and administrators. Each category will have specific functionalities according to its role.
+- LegacySeed: An application that encourages environmental responsibility through tree plantation tracking, growth photographs, and care reminders.
+- HealthConnect: An application that provides information about nearby health camps, medical checkups, and online registration facilities.
+- LifeSignal: An application that supports mental wellness through emotional well-being features and social connection facilities.
 
-The patient module will provide facilities such as user registration, login, searching for nearby health camps, viewing camp details, registering for camps, and receiving reminders. The organizer module will support adding, updating, and managing health camps along with participant registration and attendance. The doctor module will provide access to relevant checkup information, while the administrator module will support overall system management.
+Compared all three ideas based on their social usefulness, technical feasibility, development requirements, and expected outcomes. Discussed the concepts with the project guide and selected HealthConnect as the final-year project because it addresses a common healthcare problem and offers useful features for different categories of users.
 
-The technical feasibility of the project was considered by identifying suitable development technologies. Android Studio was selected as the development environment, Java as the primary programming language, and XML for designing the application interfaces. MySQL was considered for database management, along with suitable backend services for communication between the application and database.
+3. Problem Description
+Finding nearby health camps and obtaining their complete information can be difficult because details are available through different sources. People may miss important checkup opportunities due to a lack of timely information. Organizers also need an efficient way to handle registrations and attendance. HealthConnect proposes a centralized solution to make these processes easier.
 
-The proposed technologies were considered appropriate for developing an Android application with multiple user roles and database-related functionalities. The initial project scope was also defined to ensure that the application focuses on health camp discovery, registration, and management.
+4. Project Goals
+1. Develop a centralized application for locating health camps.
+2. Provide accurate and organized camp information to users.
+3. Implement registration facilities for interested participants.
+4. Provide notifications regarding upcoming health camps.
+5. Improve the management of camp details, registrations, and attendance.
+
+5. Users, Functionalities and Limitations
+
+Target Users: Patients, general public, doctors, health camp organizers, and administrators.
+
+Functionalities:
+- User registration and authentication.
+- Nearby health camp discovery.
+- Viewing camp details and medical services.
+- Online registration and registration management.
+- Camp reminders and notifications.
+- Administrative control and attendance management.
+
+*Limitations:*
+- The application depends on organizers to provide correct information.
+- An internet connection is required for accessing updated records.
+- Location features require GPS access and user permission.
+- Availability of camps depends on the organizers.
+- The application provides healthcare information but does not perform medical examinations or diagnoses.
