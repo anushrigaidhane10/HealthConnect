@@ -1,40 +1,63 @@
-### 1. Identification of Real-World Problem
-Identified the problem of limited awareness about free and affordable health camps. Many people are unable to access information about nearby medical checkup facilities because details are scattered across different sources. This creates difficulties in finding suitable health camps.
+Real-World Problem Identification -
 
-### 2. Brainstorming and Project Selection
-Explored the following three project ideas:
-- **LegacySeed:** An application that allows users to plant trees, receive reminders for their care, and track their growth through photographs.
-- **HealthConnect:** An application that helps users locate nearby health camps and access medical checkup information.
-- **LifeSignal:** A mental health and social connection application that supports emotional well-being and social interaction.
+1. I found out that many people are unaware of free and affordable health camps organized in nearby areas.
+2. I also observed that information about camp locations, dates, timings, and available medical services is shared through different sources.
+3. During this, I found that people sometimes struggle to get complete information about nearby health camps.
+4. Overall, I understood that due to a lack of proper information, people may miss important medical checkup opportunities.
 
-Compared the ideas based on their usefulness, feasibility, technical requirements, and social impact. Discussed them with the project guide and selected HealthConnect as the most practical and beneficial project. 
+Brainstorming 3 Project Ideas and Project Selection -
 
-### 3. Problem Description
-People often miss free and affordable health camps due to a lack of awareness and scattered information. Details regarding camp locations, dates, timings, and available medical services are not easily accessible. Finding suitable health camps becomes difficult without a centralized information system. Therefore, a mobile application is required to simplify health camp discovery and registration.
+My group explored the following three project ideas:
 
-### 4. Project Goals
-1. Provide information about nearby health camps.
-2. Display complete details of camps, including dates, timings, locations, and services.
-3. Allow users to register for available health camps.
-4. Send reminders about upcoming registered health camps.
-5. Simplify health camp management for organizers.
+- LegacySeed : Plant a tree, get reminded to nurture it, track its growth photos over years
+- HealthConnect : Health Camp & Checkup Locator Application 
+- LifeSignal : Mental Health & Social Connection Companion
 
-### 5. Users, Functionalities and Limitations
+I compared these ideas based on their usefulness, technical requirements, feasibility, and benefits to society. I also discussed these ideas with my project guide. After considering all the points, I selected HealthConnect : Health Camp & Checkup Locator Application as the most suitable project.
 
-**Target Users:** 
+Problem Description -
 
-Patients, general public, health camp organizers, doctors, and administrators.
+- I found that people often miss free and affordable health camps because they do not receive proper information about them. 
+- Details such as camp locations, dates, timings and available medical services are not available in one place. 
+- This makes it difficult to find suitable health camps nearby. 
+- Therefore, I identified the need for a mobile application that makes finding and registering for health camps easier.
 
-**Functionalities:**
+Project Goals -
+
+I identified the following main goals for the project:
+
+1. To help people find health camps available in nearby areas.
+2. To provide complete information about camp locations, dates, timings and available medical services.
+3. To allow users to register for health camps through the application.
+4. To send reminders about upcoming health camps to registered users.
+5. To make it easier for organizers to manage camp details, registrations, and attendance.
+
+Users or Stakeholders, Main Functionalities and Limitations -
+
+Users or Stakeholders :
+
+- Patients 
+- The general public 
+- Health camp organizers
+- Doctors 
+- Administrators
+
+Main Functionalities :
+
+I identified the following basic functionalities for the application:
+
 - User registration and login.
-- Location-based health camp searching.
-- Viewing camp details and available services.
-- Online camp registration.
-- Notifications and reminders.
-- Camp and attendance management.
+- Finding nearby health camps using location.
+- Viewing camp details and available medical services.
+- Registering for health camps online.
+- Receiving notifications and reminders about upcoming camps.
+- Managing camp details, registrations and attendance.
 
-**Limitations:**
-- Requires an internet connection for updated information and registration.
-- Depends on organizers for accurate camp details.
-- Location access requires user permission.
-- Does not provide medical diagnosis or treatment.
+Project Limitations :
+
+I identified the following limitations of the proposed application:
+
+- An internet connection is required to access updated information and register for camps.
+- The accuracy of camp details depends on the information provided by organizers.
+- Users must allow location access to find nearby health camps.
+- The application provides health camp information and registration facilities but does not provide medical diagnosis or treatment.
