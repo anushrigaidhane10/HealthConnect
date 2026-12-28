@@ -1,60 +1,87 @@
-# KUNJALI – Individual Report
+Identification of a Real-World Problem
 
-## 1. Identification of a Real-World Problem
+1. I looked into the challenges people face when trying to find health camps and preventive checkups close by.
 
-- Studied the difficulties people face in accessing preventive healthcare services.
-- Found that information about health camps is shared through posters, newspapers, social media, and local announcements.
-- Identified the lack of a common platform for finding health camps.
-- Recognized that people may miss important medical checkups because they are unaware of nearby camps.
+2. I found that organizers share camp information through posters, newspapers, social media and local announcements.
 
-## 2. Brainstorming and Project Selection
+3. I identified a problem: people have to check several sources to learn where and when a camp will happen.
 
-- Researched and shortlisted three application ideas:
-  - **LegacySeed:** A tree plantation application that reminds users to care for planted trees and keeps records of their growth.
-  - **HealthConnect:** A healthcare application that helps people find nearby health camps and checkup facilities.
-  - **LifeSignal:** A mental wellness application that supports emotional well-being and social connections.
-- Compared the ideas based on user needs, usefulness, development complexity, and ease of implementation.
-- Discussed the three ideas with the project guide.
-- Selected HealthConnect because it addresses the difficulty of finding and registering for nearby health camps.
+4. I realized that people might miss a chance for a checkup if they do not hear about a nearby  camp early enough.
 
-## 3. Problem Description
 
-- Information about health camps is spread across different communication channels.
-- People may find it difficult to get reliable camp details in one place.
-- Many people are unaware of nearby medical checkup opportunities.
-- A lack of clear information and convenient registration facilities makes it harder to attend health camps.
-- A centralized mobile application can help users find camp details and register online.
+Brainstorming and Project Selection
 
-## 4. Project Goals
+I explored three application ideas and shortlisted them:
 
-1. Create a centralized platform for health camp information.
-2. Help users find health camps near their location.
-3. Provide details about the medical services available at each camp.
-4. Reduce manual registration work through online registration.
-5. Improve communication between users and camp organizers through notifications.
+1. LegacySeed: An app that reminds users to care for the trees they have planted and helps them track each tree’s growth.
 
-## 5. Users, Functionalities, and Limitations
+2. HealthConnect: An app that helps people find health camps, see which medical services are available and register online.
 
-### Target Users
+3. LifeSignal: An app that supports well‑being and helps people build social connections.
 
-- General users and patients
-- Doctors
-- Camp organizers
-- System administrators
+I compared the three ideas based on user needs, practical usefulness and ease of development. After discussing with the project guide, I chose HealthConnect because it solves two problems: finding information about nearby health camps and registering for them.
 
-### Functionalities
 
-- Allow users to register and log in securely.
-- Display nearby health camps.
-- Let users search for camps and view their details.
-- Allow users to register for health checkup camps.
-- Send users camp-related notifications.
-- Allow organizers to manage camp schedules and participant lists.
+Problem Description
 
-### Limitations
+1. Health camp announcements may omit details such as the date, location, available services or registration process.
 
-- The availability of camp information depends on updates from organizers.
-- Most application features require an internet connection.
-- Location-based results depend on GPS availability and user permission.
-- The application cannot guarantee that medical facilities will be available at a camp.
-- The application is limited to providing information about listed health camps and managing their registrations.
+2. When information is spread across sources, people may find it hard to decide whether a camp meets their needs.
+
+3. Even if people find a camp, they may not know how to register.
+
+4. HealthConnect aims to bring camp details and online registration in one mobile app.
+
+
+Project Goals
+
+1. Provide a place to find health camp information.
+
+2. Help users find camps near their location.
+
+3. Show the medical services available at each camp.
+
+4. Reduce paperwork by allowing users to register online.
+
+5. Help organizers keep users informed about camps and registrations through notifications.
+
+
+Users, Features and Limitations
+
+Stackholders
+
+1. General users and patients: Find camps, check available services and register for checkups.
+
+2. Doctors: View camp and participant information to their role.
+
+3. Camp organizers: Manage camp schedules and participant lists.
+
+4. System administrators: Manage the application and control who can access it.
+
+
+Features
+
+1. Allow users to create an account and log in securely.
+
+2. Show health camps near the user’s location.
+
+3. Let users search for camps and view their details.
+
+4. Allow users to register online for checkups.
+
+5. Send notifications about camps and registrations.
+
+6. Help organizers manage camp schedules and participant lists.
+
+
+Limitations
+
+1. Camp information may be out of date if organizers do not update it.
+
+2. Most features require an internet connection.
+
+3. To find camps, the application needs access to the user’s location.
+
+4. A listed medical service may not be available when a user arrives at the camp.
+
+5. Users can Register only for camps listed in the application.
