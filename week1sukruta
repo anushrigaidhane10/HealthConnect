@@ -1,48 +1,51 @@
+1. Identification of Real-World Problem
 
-1. Identification of Real-World Problem -
+We found that many people do not know about health camps happening near them. They face problems in finding camp dates, locations and available medical services. Camp organizers also face difficulties in managing registration and attendance records manually. So, we decided to develop an application to solve these problems.
 
-Identified the problem of inefficient health camp information management and accessibility. People often struggle to find nearby camps, while organizers face difficulties in maintaining participant registrations and attendance records manually. This highlights the need for a digital healthcare information system.
+2. Brainstorming and Project Selection
+We discussed three project ideas:
 
-2. Brainstorming and Project Selection -
+- LegacySeed: An application to track plant growth and give reminders for plant care.
+- HealthConnect: An application to find nearby health camps and register online.
+- LifeSignal: An application to improve mental health and social connections.
 
-Considered three possible final-year project ideas:
-- LegacySeed: A digital tree plantation tracking application with plant care reminders and photo-based growth monitoring.
-- HealthConnect: A health camp locator application providing information, registration, and management facilities.
-- LifeSignal: A mental wellness companion that focuses on emotional well-being and building social connections.
-Analysed the objectives, possible features, technical requirements, and real-world benefits of all three ideas. Following evaluation and discussion with the project guide, HealthConnect was finalized as the project because it provides a practical solution to healthcare information and management problems.
+We studied all three ideas, including their features, advantages and technical requirements. After discussing with our project guide, we selected HealthConnect because it is useful for people and helps solve real-life healthcare problems.
 
-3. Problem Description -
+3. Problem Description
 
-There is no convenient centralized platform for accessing information about nearby health camps and medical checkup services. Users face difficulties in finding camp schedules and completing registrations. Organizers also experience challenges in maintaining participant information manually. HealthConnect aims to provide a common digital platform for both users and organizers.
+Currently, there is no single platform where people can easily get information about nearby health camps. People find it difficult to know camp dates, locations and available checkup services. Organizers also face problems in maintaining participant records manually. Our application will help both users and organizers.
 
-4. Project Goals -
-1) Develop a user-friendly Android application for health camp discovery.
-2) Provide location-based information about available health camps.
-3) Enable convenient online registration for medical camps.
-4) Maintain organized information about registered participants.
-5) Provide separate facilities for administrators, organizers, doctors, and users.
+4. Project Goals
 
-5.  Users, Functionalities and Limitations
+- To develop an easy-to-use Android application.
+- To help users find nearby health camps.
+- To provide online camp registration.
+- To maintain participant details digitally.
+- To provide separate facilities for users, doctors, organizers and administrators.
 
-Target Users:
-- Patients who want to attend health camps.
-- Organizers responsible for conducting camps.
-- Doctors providing medical checkup services.
-- Administrators managing the application.
+5. Users, Functionalities and Limitations
 
-Functionalities:
+Target Users
 
-- Different user roles and login facilities.
-- Health camp listing and location details.
-- Camp registration and participant records.
-- Camp information management.
-- Attendance tracking.
-- Notifications and reminders.
+- Patients: Find health camps and register for them.
+- Organizers: Add and manage health camp details.
+- Doctors: Provide medical checkup services.
+- Admin: Manage the overall application.
 
-Limitations:
+Functionalities
 
-- Only listed health camps will be available through the application.
-- Organizers must regularly update camp information.
-- The application requires suitable internet and location services.
-- Medical services depend on the respective camp organizers.
-- It does not replace direct consultation with healthcare professionals.
+- Separate login for different users.
+- Show nearby health camps.
+- Display camp date, time and location.
+- Online camp registration.
+- Maintain participant records.
+- Manage attendance.
+- Provide notifications and reminders.
+
+Limitations
+
+- Only registered health camps will be shown in the application.
+- Organizers need to update camp details regularly.
+- Internet and location services are required.
+- Medical services depend on the camp organizers.
+- The application cannot replace a doctor’s consultation.
