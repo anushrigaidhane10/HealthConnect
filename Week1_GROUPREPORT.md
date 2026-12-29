@@ -4,11 +4,11 @@ G07 : WEEK 1 – GROUP REPORT
 Milestone: Project Selection & Problem Definition
 
 
-Identification of Real-World Problem Related to my field that needs a solution.-
+1. Identification of Real-World Problem Related to my field that needs a solution.-
     
 We found a real-world problem in healthcare. Many people do not find cheap health camps because the information about the dates, places, times and services of the health camps is spread over many sources. It is hard to find a health camp near you and to get the right check‑up information on time. That is why we decided to create a digital place where all the information about health camps can be found easily.
 
-Brainstorming, discussion and Selection of Project Idea -
+2. Brainstorming, discussion and Selection of Project Idea -
 
 Our team brainstormed and evaluated three project ideas:
 
@@ -18,12 +18,12 @@ Our team brainstormed and evaluated three project ideas:
 
 We discussed about all three ideas. We checked how useful they were, whether we could actually build them, what it would take to develop them and how much they could help in the world. Then we talked things over with our project guide. We picked "HealthConnect : Health Camp & Checkup Locator Application" as our final-year project. It is an use of healthcare. It could really help more people find medical checkup services.
 
-Short Problem Description -
+3. Short Problem Description -
 
 People miss low-cost health camps because they do not know about them. The details are spread out in many places. Things like camp dates, locations, timings and the medical services offered are hard to find in one spot. So it is tough for people to locate a camp near them and get a checkup in time. That is why we need one app that makes finding and signing up for health camps simple.
 
 
-Project Goals and Objectives -
+4. Project Goals and Objectives -
 
 These are the goals I have set for the HealthConnect application:
 
@@ -35,7 +35,7 @@ These are the goals I have set for the HealthConnect application:
 5. To help organizers handle camp details, sign-ups and attendance with ease.
 
 
-Who will use our project, What it will do and Limitations -
+5) Who will use our project, What it will do and Limitations -
 
 
 Who will use our project (Users or Stakeholders)? :
@@ -59,7 +59,7 @@ Project Limitations :
 - The availability of health camps depends on participating organizers.
 - The application provides health camp information and registration facilities but does not replace professional medical consultation or diagnosis.
 
-Outcome of Week 1
+6. Outcome of Week 1
 
 By the end of the first week, our team successfully:
 - Identified a real-world healthcare related problem.
