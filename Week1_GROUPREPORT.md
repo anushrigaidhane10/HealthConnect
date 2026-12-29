@@ -61,7 +61,7 @@ Project Limitations :
 
 6. Outcome of Week 1
 
-By the end of the first week, our team successfully:
+By the end of the first week, our team successfully,
 - Identified a real-world healthcare related problem.
 - Brainstormed and evaluated three potential project ideas.
 - Discussed the proposed ideas with the project guide.
